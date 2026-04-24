@@ -91,7 +91,7 @@ export default function HeroSection() {
                 speed: 0.3,
                 straight: false,
               },
-              number: { density: { enable: true, area: 1200 }, value: 35 },
+              number: { density: { enable: true, width: 1200, height: 1200 }, value: 35 },
               opacity: { value: { min: 0.1, max: 0.35 } },
               shape: { type: "circle" },
               size: { value: { min: 0.5, max: 2 } },
